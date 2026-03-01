@@ -1,8 +1,9 @@
 # 📈 Portfolio Optimization App
 
-A Streamlit web application that performs stock portfolio optimization using Modern Portfolio Theory (Mean-Variance Optimization).
+<!-- Short description of the project -->
+A Streamlit web application that performs stock portfolio optimization using Modern Portfolio Theory (Mean-Variance Optimization).  
 
-The app allows users to select stocks, define a historical date range, adjust risk preferences, and compute an optimal portfolio allocation using convex optimization.
+The app allows users to select stocks, define a historical date range, adjust risk preferences, and compute an optimal portfolio allocation using convex optimization.  
 
 Built with Python, Streamlit, yfinance, and CVXPY.
 
@@ -10,6 +11,7 @@ Built with Python, Streamlit, yfinance, and CVXPY.
 
 ## 🚀 Live Demo
 
+<!-- Placeholder for live demo URL -->
 (Coming soon – deploy via Streamlit Cloud)
 
 ---
@@ -36,14 +38,17 @@ Built with Python, Streamlit, yfinance, and CVXPY.
 
 This application implements **Mean-Variance Optimization**:
 
-Maximize:
+**Objective Function:**  
 
-Expected Return − γ × Portfolio Variance
+\[
+\text{Maximize: Expected Return − γ × Portfolio Variance}
+\]
 
-Where:
-- γ (gamma) = risk aversion parameter
-- Portfolio variance is computed using the covariance matrix
-- Portfolio weights sum to 1
+Where:  
+
+- γ (gamma) = risk aversion parameter  
+- Portfolio variance is computed using the covariance matrix  
+- Portfolio weights sum to 1  
 
 Optimization is solved using **CVXPY** with a convex quadratic programming formulation.
 
@@ -66,10 +71,12 @@ Optimization is solved using **CVXPY** with a convex quadratic programming formu
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/portfolio-optimizer.git
+git clone https://github.com/maddisonbn/portfolio-optimizer.git
 cd portfolio-optimizer
 
-## ⚡ Quick Start
 
-pip install -r requirements.txt  
+⚡ Quick Start
+Install dependencies:
+pip install -r requirements.txt
+Run the app:
 streamlit run stocks_optimizer_streamlit.py
