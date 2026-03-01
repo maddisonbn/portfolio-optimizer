@@ -11,8 +11,7 @@ Built with Python, Streamlit, yfinance, and CVXPY.
 
 ## 🚀 Live Demo
 
-<!-- Placeholder for live demo URL -->
-(Coming soon – deploy via Streamlit Cloud)
+[Try it here!](https://share.streamlit.io/maddisonbn/portfolio-optimizer/main/stocks_optimizer_streamlit.py)
 
 ---
 
